@@ -1,0 +1,10 @@
+{
+  "fp32_size_mb": 267.9,
+  "int8_size_mb": 67.3,
+  "size_reduction_pct": 74.9,
+  "fp32_latency_ms": 29.59,
+  "int8_latency_ms": 15.84,
+  "speedup": 1.87,
+  "logit_error": 0.03133,
+  "same_prediction": true
+}

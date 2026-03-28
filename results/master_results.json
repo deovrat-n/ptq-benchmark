@@ -1,0 +1,32 @@
+{
+  "distilbert": {
+    "fp32_size_mb": 267.9,
+    "int8_size_mb": 67.3,
+    "size_reduction_pct": 74.9,
+    "fp32_latency_ms": 29.59,
+    "int8_latency_ms": 15.84,
+    "speedup": 1.87,
+    "logit_error": 0.03133,
+    "same_prediction": true,
+    "accuracy_drop_pct": 0.4
+  },
+  "resnet18": {
+    "model": "ResNet-18",
+    "quantization": "Static PTQ (QDQ INT8, Conv+Linear)",
+    "fp32_size_mb": 46.7,
+    "int8_size_mb": 11.7,
+    "size_reduction_pct": 74.9,
+    "fp32_latency_ms": 44.16,
+    "int8_latency_ms": 58.96,
+    "speedup": 0.75,
+    "prediction_agreement_pct": 97.0,
+    "mean_logit_error": 0.7764
+  },
+  "hardware": {
+    "cpu": "Intel Core i5-8250U @ 1.60GHz",
+    "avx2": true,
+    "vnni": false,
+    "avx512": false,
+    "note": "No VNNI \u2014 INT8 Conv speedup requires AVX-512 VNNI or dedicated NPU"
+  }
+}

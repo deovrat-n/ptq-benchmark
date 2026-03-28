@@ -1,0 +1,6 @@
+models/
+__pycache__/
+*.pyc
+*.pt
+.cache/
+~/.cache/huggingface/

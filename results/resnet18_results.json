@@ -1,0 +1,12 @@
+{
+  "model": "ResNet-18",
+  "fp32_onnx_size_mb": 46.7,
+  "int8_onnx_size_mb": 45.2,
+  "size_reduction_pct": 3.3,
+  "fp32_latency_ms": 47.45,
+  "int8_latency_ms": 51.43,
+  "speedup": 0.92,
+  "prediction_agreement_pct": 100.0,
+  "mean_logit_error": 0.0907,
+  "note": "dynamic PTQ on Gemm/MatMul only \u2014 Conv layers kept in FP32 for CNN stability"
+}

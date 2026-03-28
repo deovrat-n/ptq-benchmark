@@ -1,0 +1,10 @@
+{
+  "dataset": "SST-2 validation",
+  "num_samples": 500,
+  "fp32_accuracy_pct": 91.2,
+  "int8_accuracy_pct": 90.8,
+  "accuracy_drop_pct": 0.4,
+  "fp32_batch_latency_ms": 804.51,
+  "int8_batch_latency_ms": 559.74,
+  "batch_speedup": 1.44
+}

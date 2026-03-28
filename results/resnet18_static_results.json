@@ -1,0 +1,12 @@
+{
+  "model": "ResNet-18",
+  "quantization": "Static PTQ (QDQ INT8, Conv+Linear)",
+  "fp32_size_mb": 46.7,
+  "int8_size_mb": 11.7,
+  "size_reduction_pct": 74.9,
+  "fp32_latency_ms": 44.16,
+  "int8_latency_ms": 58.96,
+  "speedup": 0.75,
+  "prediction_agreement_pct": 97.0,
+  "mean_logit_error": 0.7764
+}
